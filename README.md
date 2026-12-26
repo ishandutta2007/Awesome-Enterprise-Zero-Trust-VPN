@@ -122,7 +122,18 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Zero-Trust-VPN&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Enterprise-Zero-Trust-VPN&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Zero-Trust-VPN&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Zero-Trust-VPN&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Zero-Trust VPN**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute updates
+- 📢 **Share** it with your SecOps, DevOps, and networking teams
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
 ---
 
