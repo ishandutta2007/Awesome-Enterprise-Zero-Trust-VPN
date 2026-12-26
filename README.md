@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Virtual Private Network (Cloudflare One & WARP)](https://cloudflare.com)**  
-
-  Cloud-native Zero Trust Network Access (ZTNA) and WireGuard/MASQUE-powered WARP client routing enterprise traffic across Cloudflare's global edge with device posture checks and identity-based policies.
-
-
-
-- **[Tailscale](https://tailscale.com)**  
-
-  Zero-config, identity-native WireGuard mesh VPN platform connecting laptops, servers, containers, and cloud VPCs peer-to-peer with SSO/MFA, Tailscale SSH, Funnel, and declarative ACLs.
-
-
-
-- **[WireGuard Enterprise Solutions (Pro Custodibus / Tailscale / NetBird Cloud)](https://wireguard.com)**  
-
-  Commercial enterprise management planes built around the modern, auditable Linux-kernel WireGuard protocol offering centralized key rotation, SSO, compliance logging, and SLA support.
-
-
-
-- **[NordLayer (by Nord Security)](https://nordlayer.com)**  
-
-  Cloud-based network access security and SASE platform featuring dedicated static IPs, site-to-site tunnels, Smart Remote Access, device posture monitoring, and SSO integration.
-
-
-
-- **[Perimeter 81 (Check Point Harmony SASE)](https://perimeter81.com)**  
-
-  Cloud-native Secure Access Service Edge (SASE) and ZTNA platform delivering software-defined perimeters, zero-trust application access, and Firewall-as-a-Service (FWaaS).
-
-
-
-- **[Twingate](https://twingate.com)**  
-
-  Modern Zero Trust Network Access platform replacing legacy VPN gateways with split-tunnel identity-verified connectors, phishing-resistant MFA, and granular resource-level access policies.
-
-
-
-- **[OpenVPN CloudConnexa](https://openvpn.net)**  
-
-  Cloud-delivered secure networking and ZTNA platform built on OpenVPN offering meshed site-to-site routing, cyber-threat DNS filtering, and identity-driven access controls.
-
-
-
-- **[Cato Networks SASE Cloud](https://catonetworks.com)**  
-
-  Single-pass cloud-native SASE platform converging SD-WAN, Zero Trust Network Access (ZTNA), SWG, CASB, and FWaaS on a global private backbone.
-
-
-
-- **[Zscaler Private Access (ZPA)](https://zscaler.com)**  
-
-  Enterprise cloud ZTNA service connecting authorized users directly to private internal applications using inside-out outbound connectors without ever placing users on the corporate network.
-
-
-
-- **[Mullvad VPN](https://mullvad.net)**  
-
-  Privacy-benchmark WireGuard and OpenVPN provider featuring DAITA (Defense Against AI-guided Traffic Analysis), multi-hop routing, RAM-only servers, and anonymous account numbering.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Virtual Private Network (Cloudflare One & WARP)](https://cloudflare.com)** | Cloud-native Zero Trust Network Access (ZTNA) and WireGuard/MASQUE-powered WARP client routing enterprise traffic across Cloudflare's global edge with device posture checks and identity-based policies. | $7/user/month (Pay-as-you-go) | **Free forever:** Up to 50 users, unlimited devices/user, 24h log retention, 3 gateway locations, 2 CASB integrations, 10 DEX tests/day |
+| **[Tailscale](https://tailscale.com)** | Zero-config, identity-native WireGuard mesh VPN platform connecting laptops, servers, containers, and cloud VPCs peer-to-peer with SSO/MFA, Tailscale SSH, Funnel, and declarative ACLs. | $8/user/month (Standard) | **Free forever (Personal):** Up to 6 users, unlimited devices, 3 ACL groups, 50 tagged resources, 1,000 ephemeral minutes/month |
+| **[WireGuard Enterprise Solutions (Pro Custodibus / Tailscale / NetBird Cloud)](https://wireguard.com)** | Commercial enterprise management planes built around the modern, auditable Linux-kernel WireGuard protocol offering centralized key rotation, SSO, compliance logging, and SLA support. | $5/monitored host/month (Pro Custodibus SaaS Standard) | **Free forever:** Up to 4 monitored hosts (<5 hosts) on Pro Custodibus SaaS Standard (self-hosted Community Edition also free) |
+| **[NordLayer (by Nord Security)](https://nordlayer.com)** | Cloud-based network access security and SASE platform featuring dedicated static IPs, site-to-site tunnels, Smart Remote Access, device posture monitoring, and SSO integration. | $8/user/month (Lite, billed annually) | **No free tier:** 14-day money-back guarantee on paid plans; custom PoC trials available via sales for qualifying teams (11+ employees) |
+| **[Perimeter 81 (Check Point Harmony SASE)](https://perimeter81.com)** | Cloud-native Secure Access Service Edge (SASE) and ZTNA platform delivering software-defined perimeters, zero-trust application access, and Firewall-as-a-Service (FWaaS). | ~$10/user/month (Essentials) | **No public free tier:** Restricted Proof of Concept (PoC) / guided demo evaluations available upon request via Check Point sales |
+| **[Twingate](https://twingate.com)** | Modern Zero Trust Network Access platform replacing legacy VPN gateways with split-tunnel identity-verified connectors, phishing-resistant MFA, and granular resource-level access policies. | $5/user/month (Teams) | **Free forever (Starter):** Up to 5 users, multiple devices per user, and basic zero-trust access to a limited set of resources |
+| **[OpenVPN CloudConnexa](https://openvpn.net)** | Cloud-delivered secure networking and ZTNA platform built on OpenVPN offering meshed site-to-site routing, cyber-threat DNS filtering, and identity-driven access controls. | $7/connection/month (Standard) | **Free forever:** Up to 5 seats/connections (self-hosted Access Server offers 2 free concurrent connections) |
+| **[Cato Networks SASE Cloud](https://catonetworks.com)** | Single-pass cloud-native SASE platform converging SD-WAN, Zero Trust Network Access (ZTNA), SWG, CASB, and FWaaS on a global private backbone. | Quote-based (scales by site bandwidth & user count) | **No public free tier:** Custom Proof of Concept (PoC) evaluations and guided test drives available via sales |
+| **[Zscaler Private Access (ZPA)](https://zscaler.com)** | Enterprise cloud ZTNA service connecting authorized users directly to private internal applications using inside-out outbound connectors without ever placing users on the corporate network. | ~$6–$12+/user/month ($140–$375+/user/year, quote-based) | **No public free tier:** Guided Proof of Concept (PoC) / temporary evaluation trials available via Zscaler sales |
+| **[Mullvad VPN](https://mullvad.net)** | Privacy-benchmark WireGuard and OpenVPN provider featuring DAITA (Defense Against AI-guided Traffic Analysis), multi-hop routing, RAM-only servers, and anonymous account numbering. | €5/month (flat rate, 10% off with crypto) | **No free tier or trial:** 14-day money-back guarantee on digital/crypto payments (cash payments exempt) |
 
 
 
