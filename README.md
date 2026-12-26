@@ -59,63 +59,63 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 
 ## 🔓 Open-Source GitHub Projects
 
-*(Sorted descending by GitHub stars)*
+*(Sorted descending by GitHub_Stars)*
 
-- **[Headscale (`juanfont/headscale`)](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+- **[Headscale (`juanfont/headscale`)](https://github.com/juanfont/headscale)** [![GitHub_Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   Popular open-source, self-hosted implementation of the Tailscale coordination server written in Go—allowing organizations to connect official Tailscale clients to their own private control plane.
 
-- **[Tailscale Client (`tailscale/tailscale`)](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+- **[Tailscale Client (`tailscale/tailscale`)](https://github.com/tailscale/tailscale)** [![GitHub_Stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
   Open-source cross-platform WireGuard mesh client implementing MagicDNS, DERP relay fallback, Tailscale SSH, exit nodes, and subnet routers across Linux, macOS, Windows, iOS, and Android.
 
-- **[NetBird (`netbirdio/netbird`)](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird (`netbirdio/netbird`)](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   Premier open-source Zero-Trust peer-to-peer VPN and network security platform uniting WireGuard, automated NAT traversal (ICE/STUN/TURN), OIDC SSO/MFA, device posture checks, and granular ACLs.
 
-- **[Algo VPN (`trailofbits/algo`)](https://github.com/trailofbits/algo)** [![GitHub stars](https://img.shields.io/github/stars/trailofbits/algo?style=social&color=white)](https://github.com/trailofbits/algo/stargazers)  
+- **[Algo VPN (`trailofbits/algo`)](https://github.com/trailofbits/algo)** [![GitHub_Stars](https://img.shields.io/github/stars/trailofbits/algo?style=social&color=white)](https://github.com/trailofbits/algo/stargazers)  
   Set of Ansible scripts by Trail of Bits to rapidly deploy a personal or team IPsec/WireGuard VPN in the cloud with minimal attack surface and secure defaults.
 
-- **[wg-easy (`wg-easy/wg-easy`)](https://github.com/wg-easy/wg-easy)** [![GitHub stars](https://img.shields.io/github/stars/wg-easy/wg-easy?style=social&color=white)](https://github.com/wg-easy/wg-easy/stargazers)  
+- **[wg-easy (`wg-easy/wg-easy`)](https://github.com/wg-easy/wg-easy)** [![GitHub_Stars](https://img.shields.io/github/stars/wg-easy/wg-easy?style=social&color=white)](https://github.com/wg-easy/wg-easy/stargazers)  
   The easiest way to run WireGuard VPN with a clean, containerized Web-based Admin UI for managing client configs, QR codes, and real-time traffic stats.
 
-- **[Pangolin (`fosrl/pangolin`)](https://github.com/fosrl/pangolin)** [![GitHub stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
+- **[Pangolin (`fosrl/pangolin`)](https://github.com/fosrl/pangolin)** [![GitHub_Stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
   Modern, self-hosted open-source tunneled reverse proxy management server combining WireGuard site-to-site tunnels with Traefik and SSO authentication to expose private services securely without port forwarding.
 
-- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source Zero-Trust Infrastructure Access platform replacing traditional VPNs and static SSH/database keys with short-lived identity certificates, WebAuthn MFA, and full session audit recordings.
 
-- **[Nebula (`slackhq/nebula`)](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+- **[Nebula (`slackhq/nebula`)](https://github.com/slackhq/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
   Scalable open-source peer-to-peer overlay networking tool created at Slack using mutually authenticated X.509 certificates, embedded security-group firewall rules, and lighthouse NAT punch-through.
 
-- **[OpenVPN (`OpenVPN/openvpn`)](https://github.com/OpenVPN/openvpn)** [![GitHub stars](https://img.shields.io/github/stars/OpenVPN/openvpn?style=social&color=white)](https://github.com/OpenVPN/openvpn/stargazers)  
+- **[OpenVPN (`OpenVPN/openvpn`)](https://github.com/OpenVPN/openvpn)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenVPN/openvpn?style=social&color=white)](https://github.com/OpenVPN/openvpn/stargazers)  
   Industry-standard, battle-tested open-source SSL/TLS VPN daemon supporting X.509 PKI certificates, TCP/UDP transport, TLS-Crypt obfuscation, and universal enterprise client compatibility.
 
-- **[SoftEther VPN (`SoftEtherVPN/SoftEtherVPN`)](https://github.com/SoftEtherVPN/SoftEtherVPN)** [![GitHub stars](https://img.shields.io/github/stars/SoftEtherVPN/SoftEtherVPN?style=social&color=white)](https://github.com/SoftEtherVPN/SoftEtherVPN/stargazers)  
+- **[SoftEther VPN (`SoftEtherVPN/SoftEtherVPN`)](https://github.com/SoftEtherVPN/SoftEtherVPN)** [![GitHub_Stars](https://img.shields.io/github/stars/SoftEtherVPN/SoftEtherVPN?style=social&color=white)](https://github.com/SoftEtherVPN/SoftEtherVPN/stargazers)  
   Powerful, multi-protocol open-source VPN server supporting SSL-VPN (HTTPS), OpenVPN, L2TP/IPsec, and SSTP with high throughput and strong firewall-traversal capabilities.
 
-- **[Netmaker (`gravitl/netmaker`)](https://github.com/gravitl/netmaker)** [![GitHub stars](https://img.shields.io/github/stars/gravitl/netmaker?style=social&color=white)](https://github.com/gravitl/netmaker/stargazers)  
+- **[Netmaker (`gravitl/netmaker`)](https://github.com/gravitl/netmaker)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitl/netmaker?style=social&color=white)](https://github.com/gravitl/netmaker/stargazers)  
   High-performance open-source WireGuard mesh automation platform written in Go creating fast virtual overlay networks across cloud VPCs, Kubernetes clusters, data centers, and remote clients.
 
-- **[Firezone (`firezone/firezone`)](https://github.com/firezone/firezone)** [![GitHub stars](https://img.shields.io/github/stars/firezone/firezone?style=social&color=white)](https://github.com/firezone/firezone/stargazers)  
+- **[Firezone (`firezone/firezone`)](https://github.com/firezone/firezone)** [![GitHub_Stars](https://img.shields.io/github/stars/firezone/firezone?style=social&color=white)](https://github.com/firezone/firezone/stargazers)  
   Modern, self-hostable open-source Zero-Trust access platform built on WireGuard and Rust/Elixir featuring resource-level split tunneling, OIDC/SAML SSO, and policy-based routing.
 
-- **[Innernet (`tonarino/innernet`)](https://github.com/tonarino/innernet)** [![GitHub stars](https://img.shields.io/github/stars/tonarino/innernet?style=social&color=white)](https://github.com/tonarino/innernet/stargazers)  
+- **[Innernet (`tonarino/innernet`)](https://github.com/tonarino/innernet)** [![GitHub_Stars](https://img.shields.io/github/stars/tonarino/innernet?style=social&color=white)](https://github.com/tonarino/innernet/stargazers)  
   Rust-built open-source private network system utilizing WireGuard and CIDR-based access control lists inspired by Tailscale and Nebula for self-hosted infrastructure teams.
 
-- **[Pritunl (`pritunl/pritunl`)](https://github.com/pritunl/pritunl)** [![GitHub stars](https://img.shields.io/github/stars/pritunl/pritunl?style=social&color=white)](https://github.com/pritunl/pritunl/stargazers)  
+- **[Pritunl (`pritunl/pritunl`)](https://github.com/pritunl/pritunl)** [![GitHub_Stars](https://img.shields.io/github/stars/pritunl/pritunl?style=social&color=white)](https://github.com/pritunl/pritunl/stargazers)  
   Enterprise-grade open-source distributed OpenVPN and WireGuard server featuring a clean web management console, multi-cloud VPC peering, RADIUS/SSO/2FA, and horizontal clustering.
 
-- **[Pomerium (`pomerium/pomerium`)](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium (`pomerium/pomerium`)](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   CNCF open-source identity-aware reverse proxy (BeyondCorp/ZPA alternative) enforcing continuous OIDC/SAML authentication, device identity, and fine-grained authorization in front of internal web apps and TCP services.
 
-- **[WireGuard Go (`WireGuard/wireguard-go`)](https://github.com/WireGuard/wireguard-go)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-go?style=social&color=white)](https://github.com/WireGuard/wireguard-go/stargazers)  
+- **[WireGuard Go (`WireGuard/wireguard-go`)](https://github.com/WireGuard/wireguard-go)** [![GitHub_Stars](https://img.shields.io/github/stars/WireGuard/wireguard-go?style=social&color=white)](https://github.com/WireGuard/wireguard-go/stargazers)  
   Userspace Go implementation of the modern WireGuard cryptographic VPN protocol for platforms without native kernel module support.
 
-- **[OpenZiti (`openziti/ziti`)](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti (`openziti/ziti`)](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   Comprehensive open-source Zero Trust Network Access (ZTNA) overlay platform enabling applications and hosts to embed mutual-TLS encrypted zero-trust connectivity with zero open inbound ports.
 
-- **[Defguard (`DefGuard/defguard`)](https://github.com/DefGuard/defguard)** [![GitHub stars](https://img.shields.io/github/stars/DefGuard/defguard?style=social&color=white)](https://github.com/DefGuard/defguard/stargazers)  
+- **[Defguard (`DefGuard/defguard`)](https://github.com/DefGuard/defguard)** [![GitHub_Stars](https://img.shields.io/github/stars/DefGuard/defguard?style=social&color=white)](https://github.com/DefGuard/defguard/stargazers)  
   Enterprise open-source Zero-Trust access platform in Rust delivering true WireGuard 2FA/MFA, SSO, hardware security key (YubiKey) provisioning, and multi-site gateway management.
 
-- **[WireGuard Linux (`WireGuard/wireguard-linux`)](https://github.com/WireGuard/wireguard-linux)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-linux?style=social&color=white)](https://github.com/WireGuard/wireguard-linux/stargazers)  
+- **[WireGuard Linux (`WireGuard/wireguard-linux`)](https://github.com/WireGuard/wireguard-linux)** [![GitHub_Stars](https://img.shields.io/github/stars/WireGuard/wireguard-linux?style=social&color=white)](https://github.com/WireGuard/wireguard-linux/stargazers)  
   Flagship, modern, high-speed cryptographic VPN protocol built into the Linux kernel using Noise protocol framework, ChaCha20-Poly1305, and Curve25519 in under 4,000 lines of auditable code.
 
 ---
@@ -143,4 +143,4 @@ Contributions are welcome! Please open a Pull Request to add or update entries. 
 
 ## ⚠️ Disclaimer
 
-Pricing, valuations, and star counts are approximate and subject to change. Always verify current terms and pricing directly with the respective vendors.
+Pricing, valuations, and Stars_Counts are approximate and subject to change. Always verify current terms and pricing directly with the respective vendors.
